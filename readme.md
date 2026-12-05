@@ -23,10 +23,10 @@ Materials Needed:
 | 14 | OUT1 | Button (Customizable, Came built into mine) |
 | 0 | OUT1 | Button (Customizable, Came built into mine) |
 
-> !NOTE
+> [!NOTE]
 > Note: T-Display-S3 comes with buttons on pins 14 and 0, if you are using something else, consider adjusting the pinouts
 
-> !WARNING
+> [!WARNING]
 > Do not power the WS2812B matrix from your ESP32, it could draw too much current and fry your board. Use an external power supply like a battery
 
 ## Controls
@@ -48,5 +48,6 @@ Materials Needed:
 
 ### ESP32 Button Functions:
 | Button | Action |
+| --- | --- |
 | Btn (14) | Increase brightness by 5 |
 | Boot btn (0) | Decrease brightness by 5 |
