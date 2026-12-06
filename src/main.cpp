@@ -112,7 +112,30 @@ void displayBrightness() {
   matrix.setTextColor(matrix.Color(255,255,255), matrix.Color(0,0,0));
   matrix.print(matrix.getBrightness());
   matrix.show();
-  delay(2000);
+  delay(250);
+  long last = millis();
+  while(millis() - last < 2000) {
+    if(digitalRead(0) == LOW) {
+      matrix.setBrightness(matrix.getBrightness()+5);
+      matrix.clear();
+      matrix.setCursor(3,4);
+      matrix.setTextColor(matrix.Color(255,255,255), matrix.Color(0,0,0));
+      matrix.print(matrix.getBrightness());
+      matrix.show();
+      delay(250);
+      last = millis();
+    }
+    else if(digitalRead(14) == LOW) {
+      matrix.setBrightness(matrix.getBrightness()-5);
+      matrix.clear();
+      matrix.setCursor(3,4);
+      matrix.setTextColor(matrix.Color(255,255,255), matrix.Color(0,0,0));
+      matrix.print(matrix.getBrightness());
+      matrix.show();
+      delay(250);
+      last = millis();
+    }
+  }
   matrix.clear();
 }
 
